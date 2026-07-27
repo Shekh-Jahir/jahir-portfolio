@@ -1,0 +1,52 @@
+/*Services*/
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    transition: .4s;
+}
+
+    .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0,212,255,.18);
+        border-color: #00d4ff;
+    }
+
+    .service-card i {
+        font-size: 50px;
+        color: #00d4ff;
+        margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+        color: #fff;
+        margin-bottom: 15px;
+        font-size: 25px;
+    }
+
+    .service-card p {
+        color: #cfd8dc;
+        line-height: 1.8;
+        font-size: 16px;
+    }
+
+@media(max-width:768px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+}

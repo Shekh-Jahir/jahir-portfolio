@@ -1,0 +1,222 @@
+/*==============================
+        CONTACT SECTION
+==============================*/
+
+.contact {
+    padding: 30px 0;
+}
+
+    .contact .container {
+        max-width: 1200px;
+    }
+
+.contact-box {
+    background: rgba(255,255,255,.04);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 25px;
+    padding: 20px 15px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: .4s;
+}
+
+    .contact-box:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 0 35px rgba(0,183,255,.25);
+    }
+
+    .contact-box::before {
+        content: "";
+        position: absolute;
+        width: 250px;
+        height: 250px;
+        background: #1db7ff;
+        border-radius: 50%;
+        filter: blur(90px);
+        opacity: .25;
+        top: -70px;
+        right: -70px;
+    }
+
+
+/*==============================
+        TITLE
+==============================*/
+.contact .section-title {
+    margin-bottom: 20px;
+}
+
+.contact .section-title h2 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.contact .section-title p {
+    color: #d4d4d4;
+    margin-top: 8px;
+    font-size: 20px;
+}
+
+
+/*==============================
+        RESUME BUTTON
+==============================*/
+
+.resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #27b8ff;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .35s;
+    margin: 20px 0;
+
+}
+
+    .resume-btn:hover {
+        background: #0598dc;
+        color: #fff;
+        transform: translateY(-4px);
+        box-shadow: 0 0 20px rgba(39,184,255,.5);
+    }
+
+    .resume-btn i {
+        font-size: 20px;
+    }
+
+
+/*==============================
+        CONTACT INFO
+==============================*/
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 3px;
+}
+
+    .contact-info a,
+    .contact-info span {
+        color: #f1f5f9;
+        text-decoration: none;
+        font-size: 19px;
+        transition: .3s;
+    }
+
+        .contact-info a:hover {
+            color: #38bdf8;
+        }
+
+    .contact-info i {
+        color: #38bdf8;
+        width: 35px;
+        font-size: 24px;
+    }
+
+
+/*==============================
+        SOCIAL ICONS
+==============================*/
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+    .social-links a {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgba(255,255,255,.06);
+        color: #38bdf8;
+        font-size: 26px;
+        transition: .35s;
+    }
+
+        .social-links a:hover {
+            background: #38bdf8;
+            color: #fff;
+            transform: translateY(-6px);
+            box-shadow: 0 0 20px #38bdf8;
+        }
+
+
+/*==============================
+        MOBILE
+==============================*/
+
+@media(max-width:768px) {
+
+    .contact {
+        padding: 70px 15px;
+    }
+
+    .contact-box {
+        padding: 40px 20px;
+    }
+
+    .contact .section-title h2 {
+        font-size: 34px;
+    }
+
+    .contact .section-title p {
+        font-size: 17px;
+    }
+
+    .resume-btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 17px;
+    }
+
+    .contact-info a,
+    .contact-info span {
+        font-size: 18px;
+    }
+
+    .contact-info i {
+        font-size: 20px;
+        width: 28px;
+    }
+
+    .social-links {
+        gap: 15px;
+    }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            font-size: 22px;
+        }
+}
+.availability {
+    margin-top: 15px;
+    color: #8df58d;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+    .availability i {
+        font-size: 10px;
+        margin-right: 6px;
+        color: #00ff6a;
+    }
+.section-title{
+    color:deepskyblue;
+
+}

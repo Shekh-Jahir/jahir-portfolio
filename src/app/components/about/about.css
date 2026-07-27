@@ -1,0 +1,50 @@
+/*about*/
+.about {
+    padding: 0px 0;
+    background: #0b1f33;
+    padding-bottom: -30px;
+}
+
+.about-content {
+    border: 1px solid;
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 20px;
+    padding: 25px;
+    background: rgba(255,255,255,.03);
+}
+
+    .about-content h2 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 25px;
+    }
+
+        .about-content h2 span {
+            color: #00abf0;
+        }
+
+    .about-content h4 {
+        font-size: 20px;
+        color: #00abf0;
+        margin: 15px 0 8px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 10px;
+        color: #d8d8d8;
+        text-align: justify;
+    }
+
+.about-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+    .about-list li {
+        font-size: 15px;
+        color: #d8d8d8;
+        margin-bottom: 6px;
+        line-height: 1.5;
+    }
